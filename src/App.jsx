@@ -53,7 +53,7 @@ function App() {
           </div>
           <div className="contact-item">
             <span className="contact-icon">📞</span>
-            <a href="tel:0710165356">0710165356</a>
+            <a href="tel:0710165356">+254710165356</a>
           </div>
           <div className="contact-item">
             <span className="contact-icon">✉️</span>
