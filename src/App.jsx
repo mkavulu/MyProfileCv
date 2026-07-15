@@ -9,7 +9,7 @@ function App() {
   const devSkills = [
     "HTML5 & CSS3", "JavaScript (ES6+)", "React.js", "Angular", 
     "Python (Django & Django REST Framework)", "PostgreSQL", "MySQL", "SQLite", 
-    "JWT Authentication & API Security", "Git & GitHub", "Docker & Linux Server Management","Netlify","versile"
+    "JWT Authentication & API Security", "Git & GitHub", "Docker & Linux Server Management","Netlify","vercel"
   ];
 
   const workExperience = [
